@@ -2,4 +2,4 @@ There is a "Multiple select" field in the Airtable base labeled `issue(s)`. This
 
 issue|count|description
 ---|---|---
-`no DOI`|3|intake doesn't include the DOI. In the database, the DOI is considered the datetime of the initial scrape
+`no DOI`|[3](https://airtable.com/shrsIcuTi46sOoiIS)|intake doesn't include the `DOI`. As a fallback, `DOI` has been set equal to `initial_scrape`
